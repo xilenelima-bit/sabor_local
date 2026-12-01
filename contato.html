@@ -1,0 +1,225 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contato - Sabor Local</title>
+
+    <link rel="stylesheet" href="meu.css">
+</head>
+
+<body>
+
+    <a href="#conteudo" class="pular-conteudo">
+        Pular para o conteúdo principal
+    </a>
+
+    <header>
+
+        <img
+            src="logo.jpg"
+            alt="Logotipo do Sabor Local, com um símbolo de localização contendo um garfo, uma colher e folhas verdes."
+            class="logo"
+        >
+
+        <h1>Entre em contato</h1>
+
+        <p>Estamos aqui para ouvir você!</p>
+
+    </header>
+
+    <nav aria-label="Menu principal">
+
+        <ul>
+
+            <li><a href="index.html">Início</a></li>
+
+            <li><a href="cadastro.html">Cadastro</a></li>
+
+            <li><a href="consumidor.html">Consumidor</a></li>
+
+            <li><a href="produtor.html">Produtor</a></li>
+
+            <li>
+                <a href="contato.html" aria-current="page">
+                    Contato
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+    <main id="conteudo">
+
+        <section class="cartao">
+
+            <h2>Fale com o Sabor Local</h2>
+
+            <p>
+                Tem alguma dúvida, sugestão ou deseja saber mais
+                sobre nossa plataforma?
+            </p>
+
+            <p>
+                Utilize o formulário abaixo para apresentar
+                sua mensagem.
+            </p>
+
+            <p>
+                Sua participação é importante para o desenvolvimento
+                de uma plataforma que valoriza os pequenos produtores
+                e aproxima consumidores.
+            </p>
+
+        </section>
+
+        <section>
+
+            <h2>Envie sua mensagem</h2>
+
+            <form action="#" method="get">
+
+                <fieldset>
+
+                    <legend>Seus dados</legend>
+
+                    <label for="nomeContato">
+                        Nome completo (obrigatório):
+                    </label>
+
+                    <input
+                        type="text"
+                        id="nomeContato"
+                        name="nomeContato"
+                        autocomplete="name"
+                        placeholder="Digite seu nome completo"
+                        required
+                    >
+
+                    <label for="emailContato">
+                        E-mail (obrigatório):
+                    </label>
+
+                    <input
+                        type="email"
+                        id="emailContato"
+                        name="emailContato"
+                        autocomplete="email"
+                        placeholder="exemplo@email.com"
+                        required
+                    >
+
+                </fieldset>
+
+                <fieldset>
+
+                    <legend>Informações da mensagem</legend>
+
+                    <label for="assunto">
+                        Assunto (obrigatório):
+                    </label>
+
+                    <select
+                        id="assunto"
+                        name="assunto"
+                        required
+                    >
+
+                        <option value="">
+                            Selecione um assunto
+                        </option>
+
+                        <option value="duvida">
+                            Dúvidas sobre a plataforma
+                        </option>
+
+                        <option value="consumidor">
+                            Atendimento ao consumidor
+                        </option>
+
+                        <option value="produtor">
+                            Atendimento ao produtor
+                        </option>
+
+                        <option value="sugestao">
+                            Sugestões
+                        </option>
+
+                        <option value="outro">
+                            Outros assuntos
+                        </option>
+
+                    </select>
+
+                    <label for="mensagem">
+                        Escreva sua mensagem (obrigatório):
+                    </label>
+
+                    <textarea
+                        id="mensagem"
+                        name="mensagem"
+                        rows="6"
+                        placeholder="Digite sua mensagem aqui"
+                        required
+                    ></textarea>
+
+                </fieldset>
+
+                <button type="submit">
+                    Enviar mensagem
+                </button>
+
+            </form>
+
+        </section>
+
+        <section class="cartao">
+
+            <h2>Conheça nossas outras páginas</h2>
+
+            <p>
+                Quer conhecer melhor nossa proposta?
+                Acesse as outras áreas do Sabor Local.
+            </p>
+
+            <ul>
+
+                <li>
+                    <a href="consumidor.html">
+                        Área do consumidor
+                    </a>
+                </li>
+
+                <li>
+                    <a href="produtor.html">
+                        Área do produtor
+                    </a>
+                </li>
+
+                <li>
+                    <a href="cadastro.html">
+                        Página de cadastro
+                    </a>
+                </li>
+
+            </ul>
+
+        </section>
+
+    </main>
+
+    <footer>
+
+        <p>Sabor Local - Valorizando os pequenos produtores.</p>
+
+        <p>Curitiba - Paraná.</p>
+
+    </footer>
+
+</body>
+
+</html>
